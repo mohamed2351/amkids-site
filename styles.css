@@ -653,9 +653,9 @@ html[dir="rtl"] .drawer { transform: translateX(102%); }
 /* ---------------------------------------------------------------- responsive */
 
 @media (max-width: 900px) {
-  .hero { grid-template-columns: 1fr 112px; align-items: start; }
+  .hero { grid-template-columns: 1fr 116px; align-items: start; }
   .hero h1 { font-size: clamp(1.5rem, 5vw, 2.1rem); }
-  .hero-plate { width: 100%; padding: 0; border-radius: 14px; margin-top: 26px; overflow: hidden; }
+  .hero-plate { width: 100%; padding: 0; border: 0; background: transparent; box-shadow: none; border-radius: 0; margin-top: 24px; overflow: visible; }
   .hero-logo-full { display: none; }
   .hero-logo-mark { display: block; width: 100%; }
 }
@@ -670,7 +670,7 @@ html[dir="rtl"] .drawer { transform: translateX(102%); }
   .cart-count { min-width: 19px; height: 19px; font-size: .66rem; }
 
   .hero { padding: 16px 14px 14px; gap: 12px; grid-template-columns: 1fr 104px; align-items: start; }
-  .hero-plate { width: 100%; padding: 0; border-radius: 12px; margin-top: 22px; overflow: hidden; border-color: #d9cfb8; }
+  .hero-plate { width: 100%; padding: 0; border: 0; background: transparent; box-shadow: none; border-radius: 0; margin-top: 20px; overflow: visible; }
   .eyebrow { font-size: .68rem; margin-bottom: 8px; letter-spacing: .14em; }
   .hero h1 { font-size: clamp(1.35rem, 5.6vw, 1.75rem); line-height: 1.25; }
   .lede { margin-top: 10px; font-size: .82rem; }
